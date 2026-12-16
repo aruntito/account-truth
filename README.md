@@ -2,7 +2,7 @@
 
 Align profiles and track publishing or submission state across web platforms without overstating progress. Use for multi-platform profile updates, directory and editorial submissions, article publishing and account setup, when created, submitted, pending, scheduled, published and verified must stay separate. Covers . For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
 
-Part of the 99-skill locked one-stop kit at [aruntito/skills](https://github.com/aruntito/skills), built around the mistakes everyone makes with AI. Works with Muse, ChatGPT, Codex, Cursor, Grok Bot and any AI agent.
+Part of the 99-skill locked kit at [aruntito/skills](https://github.com/aruntito/skills). Works with Muse, ChatGPT, Codex, Cursor, Grok Bot and any AI agent.
 
 ## Install
 
@@ -10,9 +10,7 @@ Part of the 99-skill locked one-stop kit at [aruntito/skills](https://github.com
 npx skills add aruntito/account-truth
 ```
 
-Or install the full kit: `npx skills add aruntito/skills --all`
-
-Each AI installs through its own route. See [PORTABILITY.md](PORTABILITY.md) for Muse, Dots, Grok Bot, Claude Code, ChatGPT, Codex, Cursor, Copilot, Gemini CLI, bots, and a paste-in fallback for any AI.
+Full kit: `npx skills add aruntito/skills --all`. Each AI installs through its own route, see [PORTABILITY.md](PORTABILITY.md).
 
 ## The skill, explained
 
@@ -88,11 +86,11 @@ Read it top to bottom. Each box in account truth must leave evidence the next bo
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are for multi-platform profile updates, directory and editorial submissions, article publishing and account setup, when created, submitted, pending, scheduled, published and verified must stay separate. A careful run:
 
 
 
-The output is the account truth result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the account-truth result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
@@ -137,7 +135,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 3. Description length: 531 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 3. Description length: 530 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for account truth: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -182,10 +180,6 @@ Stop before the damage spreads. For account-truth, first protect what cannot be 
 
 Pair account-truth with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.
 
-## Complete kit
-
-This dedicated repo mirrors [aruntito/skills](https://github.com/aruntito/skills), the source of truth. 99 skills locked, covering foundation, build, security, business, planning, writing, AI and career. No skill 100. Existing skills only get stronger.
-
 ## License
 
-MIT. See [LICENSE](LICENSE). By Arun Dharavath, Founder and CEO of TITORA.
+MIT. By Arun Dharavath, Founder and CEO of TITORA.
